@@ -17,5 +17,5 @@ I am creating a link to a [[Link to third page|ThirdPage]]
 
 and linking an image
 
-![](images/img.jpg)
+![](https://raw.githubusercontent.com/wiki/lelefante/wiki-test/images/img.jpg)
 
