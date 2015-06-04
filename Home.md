@@ -14,3 +14,6 @@ The main purpose of this module is to connect Magento to the ContactLab Platform
 
 
 I am creating a link to a [[Link to third page|ThirdPage]]
+
+and linking an image
+
