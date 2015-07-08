@@ -11,7 +11,9 @@ The main purpose of this module is to connect Magento to the ContactLab Platform
 * a function to send transactional email through ContactLab Smart Relay
 * a function to send Magento campaigns, abandoned cart and wishlist remind through the ContactLab XML Delivery
 * a queue to manage tasks
+⟁ Your browser  ⟁ Arial  ⟁ Times New Roman
 
+ &#9112;
 
 I am creating a link to a [[Link to third page|ThirdPage]]
 
